@@ -21,7 +21,7 @@
     "gridColor": 10401023,
     "gridAlpha": 0.8,
     "snap": true,
-    "zoomFactor": 0.7130377630690723,
+    "zoomFactor": 0.40575189059440103,
     "windowMask": false,
     "selectedLayer": "",
     "gameEditorMode": "instances-editor"
@@ -3038,23 +3038,6 @@
       "x": 704,
       "y": 416,
       "zOrder": 108,
-      "numberProperties": [],
-      "stringProperties": [],
-      "initialVariables": []
-    },
-    {
-      "angle": 0,
-      "customSize": true,
-      "depth": 1,
-      "height": 96,
-      "keepRatio": true,
-      "layer": "",
-      "name": "Portal",
-      "persistentUuid": "a0f0d4be-26f8-4f1b-b8cd-69a5f5404144",
-      "width": 64,
-      "x": 256,
-      "y": 576,
-      "zOrder": 24,
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []

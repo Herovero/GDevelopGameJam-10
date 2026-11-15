@@ -90,6 +90,19 @@
           "parameters": [
             "Exit_button"
           ]
+        },
+        {
+          "type": {
+            "value": "PlayMusicOnChannel"
+          },
+          "parameters": [
+            "",
+            "assets/bgm/noahbroah-pixel-mist-473049.mp3",
+            "4",
+            "",
+            "50",
+            "1"
+          ]
         }
       ]
     },
@@ -284,6 +297,15 @@
         }
       ],
       "actions": [
+        {
+          "type": {
+            "value": "StopMusicChannel"
+          },
+          "parameters": [
+            "",
+            "4"
+          ]
+        },
         {
           "type": {
             "value": "Scene"
