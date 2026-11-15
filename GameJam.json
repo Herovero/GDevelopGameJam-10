@@ -1,5 +1,5 @@
 {
-  "firstLayout": "Main Scene",
+  "firstLayout": "Main Menu",
   "gdVersion": {
     "build": 287,
     "major": 5,
@@ -1075,6 +1075,125 @@
         "metadata": "",
         "name": "crystal cave tiles5.png",
         "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/black screen.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/black screen.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/menuUI/start button.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/menuUI/start button.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/menuUI/quit button.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/menuUI/quit button.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/menuUI/exit button.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/menuUI/exit button.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/menuUI/control button.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/menuUI/control button.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/menuUI/start button hover.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/menuUI/start button hover.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/menuUI/control button hover.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/menuUI/control button hover.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/menuUI/exit button hover.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/menuUI/exit button hover.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/menuUI/A key.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/menuUI/A key.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/menuUI/D key.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/menuUI/D key.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/menuUI/space bar key.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/menuUI/space bar key.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/menuUI/mouse right click.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/menuUI/mouse right click.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "../../Title (2).png",
+        "kind": "image",
+        "metadata": "",
+        "name": "../../Title (2).png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/menuUI/Game title.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/menuUI/Game title.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/fonts/Ithaca-LVB75.ttf",
+        "kind": "font",
+        "metadata": "",
+        "name": "assets/fonts/Ithaca-LVB75.ttf",
         "userAdded": false
       }
     ]

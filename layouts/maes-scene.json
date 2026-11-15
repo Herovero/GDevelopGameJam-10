@@ -21,7 +21,7 @@
     "gridColor": 10401023,
     "gridAlpha": 0.8,
     "snap": true,
-    "zoomFactor": 0.8416428125373469,
+    "zoomFactor": 0.4194339782759245,
     "windowMask": false,
     "selectedLayer": "",
     "gameEditorMode": "instances-editor"
@@ -57,6 +57,12 @@
       "persistentUuid": "c42c82df-87f3-4610-92cd-396c2df99227",
       "type": "number",
       "value": 0
+    },
+    {
+      "name": "PlayerHasWon",
+      "persistentUuid": "43abd630-afbe-4849-8865-5d2fe6eef826",
+      "type": "boolean",
+      "value": false
     }
   ],
   "instances": [
