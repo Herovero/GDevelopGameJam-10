@@ -3816,7 +3816,15 @@
         },
         {
           "type": {
-            "value": "BooleanVariable"
+            "value": "BuiltinCommonInstructions::Once"
+          },
+          "parameters": []
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "SetBooleanVariable"
           },
           "parameters": [
             "PlayerHasWon",
@@ -3824,14 +3832,6 @@
             ""
           ]
         },
-        {
-          "type": {
-            "value": "BuiltinCommonInstructions::Once"
-          },
-          "parameters": []
-        }
-      ],
-      "actions": [
         {
           "type": {
             "value": "ShowLayer"
@@ -3851,7 +3851,30 @@
             "=",
             "100"
           ]
+        }
+      ]
+    },
+    {
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "BooleanVariable"
+          },
+          "parameters": [
+            "PlayerHasWon",
+            "True",
+            ""
+          ]
         },
+        {
+          "type": {
+            "value": "BuiltinCommonInstructions::Once"
+          },
+          "parameters": []
+        }
+      ],
+      "actions": [
         {
           "type": {
             "value": "PlaySound"
