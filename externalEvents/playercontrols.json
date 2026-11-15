@@ -1,5 +1,5 @@
 {
-  "associatedLayout": "Veron's Scene",
+  "associatedLayout": "Mae's Scene",
   "name": "PlayerControls",
   "events": [
     {
@@ -23,6 +23,16 @@
             "Animation",
             "=",
             "\"Idle\""
+          ]
+        },
+        {
+          "type": {
+            "value": "BooleanVariable"
+          },
+          "parameters": [
+            "PlayerHasWon",
+            "=",
+            ""
           ]
         }
       ],
@@ -71,6 +81,16 @@
             "=",
             "\"Idle\""
           ]
+        },
+        {
+          "type": {
+            "value": "BooleanVariable"
+          },
+          "parameters": [
+            "PlayerHasWon",
+            "=",
+            ""
+          ]
         }
       ],
       "actions": [
@@ -118,6 +138,16 @@
             "=",
             "\"Idle\""
           ]
+        },
+        {
+          "type": {
+            "value": "BooleanVariable"
+          },
+          "parameters": [
+            "PlayerHasWon",
+            "=",
+            ""
+          ]
         }
       ],
       "actions": [
@@ -154,6 +184,16 @@
             "Animation",
             "=",
             "\"Idle\""
+          ]
+        },
+        {
+          "type": {
+            "value": "BooleanVariable"
+          },
+          "parameters": [
+            "PlayerHasWon",
+            "=",
+            ""
           ]
         }
       ],

@@ -1,5 +1,5 @@
 {
-  "firstLayout": "Main Menu",
+  "firstLayout": "Main Scene",
   "gdVersion": {
     "build": 287,
     "major": 5,
@@ -1078,122 +1078,210 @@
         "userAdded": false
       },
       {
-        "file": "assets/black screen.png",
+        "file": "cave bg.png",
         "kind": "image",
         "metadata": "",
-        "name": "assets/black screen.png",
+        "name": "cave bg.png",
         "smoothed": false,
         "userAdded": false
       },
       {
-        "file": "assets/menuUI/start button.png",
-        "kind": "image",
-        "metadata": "",
-        "name": "assets/menuUI/start button.png",
-        "smoothed": false,
-        "userAdded": false
-      },
-      {
-        "file": "assets/menuUI/quit button.png",
-        "kind": "image",
-        "metadata": "",
-        "name": "assets/menuUI/quit button.png",
-        "smoothed": false,
-        "userAdded": false
-      },
-      {
-        "file": "assets/menuUI/exit button.png",
-        "kind": "image",
-        "metadata": "",
-        "name": "assets/menuUI/exit button.png",
-        "smoothed": false,
-        "userAdded": false
-      },
-      {
-        "file": "assets/menuUI/control button.png",
-        "kind": "image",
-        "metadata": "",
-        "name": "assets/menuUI/control button.png",
-        "smoothed": false,
-        "userAdded": false
-      },
-      {
-        "file": "assets/menuUI/start button hover.png",
-        "kind": "image",
-        "metadata": "",
-        "name": "assets/menuUI/start button hover.png",
-        "smoothed": false,
-        "userAdded": false
-      },
-      {
-        "file": "assets/menuUI/control button hover.png",
-        "kind": "image",
-        "metadata": "",
-        "name": "assets/menuUI/control button hover.png",
-        "smoothed": false,
-        "userAdded": false
-      },
-      {
-        "file": "assets/menuUI/exit button hover.png",
-        "kind": "image",
-        "metadata": "",
-        "name": "assets/menuUI/exit button hover.png",
-        "smoothed": false,
-        "userAdded": false
-      },
-      {
-        "file": "assets/menuUI/A key.png",
-        "kind": "image",
-        "metadata": "",
-        "name": "assets/menuUI/A key.png",
-        "smoothed": false,
-        "userAdded": false
-      },
-      {
-        "file": "assets/menuUI/D key.png",
-        "kind": "image",
-        "metadata": "",
-        "name": "assets/menuUI/D key.png",
-        "smoothed": false,
-        "userAdded": false
-      },
-      {
-        "file": "assets/menuUI/space bar key.png",
-        "kind": "image",
-        "metadata": "",
-        "name": "assets/menuUI/space bar key.png",
-        "smoothed": false,
-        "userAdded": false
-      },
-      {
-        "file": "assets/menuUI/mouse right click.png",
-        "kind": "image",
-        "metadata": "",
-        "name": "assets/menuUI/mouse right click.png",
-        "smoothed": false,
-        "userAdded": false
-      },
-      {
-        "file": "../../Title (2).png",
-        "kind": "image",
-        "metadata": "",
-        "name": "../../Title (2).png",
-        "smoothed": false,
-        "userAdded": false
-      },
-      {
-        "file": "assets/menuUI/Game title.png",
-        "kind": "image",
-        "metadata": "",
-        "name": "assets/menuUI/Game title.png",
-        "smoothed": false,
-        "userAdded": false
-      },
-      {
-        "file": "assets/fonts/Ithaca-LVB75.ttf",
+        "file": "MotionControl-Bold.otf",
         "kind": "font",
         "metadata": "",
-        "name": "assets/fonts/Ithaca-LVB75.ttf",
+        "name": "MotionControl-Bold.otf",
+        "userAdded": false
+      },
+      {
+        "file": "assets/Orange Bubble Button_Hovered.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Orange Bubble Button_Hovered.png",
+        "smoothed": false,
+        "userAdded": true,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Menu buttons/c7108719eeb51696e6b9bcca1280e5403f7867491f3b02101f759d0e55b112fe_Orange Bubble Button_Hovered.png",
+          "name": "Orange Bubble Button_Hovered.png"
+        }
+      },
+      {
+        "file": "assets/Orange Bubble Button_Idle.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Orange Bubble Button_Idle.png",
+        "smoothed": false,
+        "userAdded": true,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Menu buttons/c97e04689076f4c138d10a0dde322d982b332595bce0fe8007ce14bb7a22af21_Orange Bubble Button_Idle.png",
+          "name": "Orange Bubble Button_Idle.png"
+        }
+      },
+      {
+        "file": "assets/Orange Bubble Button_Pressed.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Orange Bubble Button_Pressed.png",
+        "smoothed": false,
+        "userAdded": true,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Menu buttons/4c35e1cf340a1121bb63e0d0ef834876be8b9427c5a30bafb2e043640d27aab4_Orange Bubble Button_Pressed.png",
+          "name": "Orange Bubble Button_Pressed.png"
+        }
+      },
+      {
+        "file": "assets/Poppins-Medium.ttf",
+        "kind": "font",
+        "metadata": "",
+        "name": "Poppins-Medium.ttf",
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Menu buttons/b81b0bcafdd4279f3bf8d4d3865f51b9961292dad8b5ccbe88807c8acfb6b11d_Poppins-Medium.ttf",
+          "name": "Poppins-Medium.ttf"
+        }
+      },
+      {
+        "file": "assets/On Screen Controls Button_Hovered.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "On Screen Controls Button_Hovered.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Menu buttons/16e804dda11f82902d6b7469420d7b3b81d68ef00af71783070dd284114e8cdc_On Screen Controls Button_Hovered.png",
+          "name": "On Screen Controls Button_Hovered.png"
+        }
+      },
+      {
+        "file": "assets/On Screen Controls Button_Idle.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "On Screen Controls Button_Idle.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Menu buttons/174644b98156cc55e10a4eb991aebb06e0a2c9f98915abb1422cababc3124de3_On Screen Controls Button_Idle.png",
+          "name": "On Screen Controls Button_Idle.png"
+        }
+      },
+      {
+        "file": "assets/On Screen Controls Button_Pressed.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "On Screen Controls Button_Pressed.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Menu buttons/5a44f1cb97ef7da59c97179346b71d3f5b913af0208795784707c062fc20749f_On Screen Controls Button_Pressed.png",
+          "name": "On Screen Controls Button_Pressed.png"
+        }
+      },
+      {
+        "file": "assets/Roboto-Bold.ttf",
+        "kind": "font",
+        "metadata": "",
+        "name": "Roboto-Bold.ttf",
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Menu buttons/3bd40ac788d44626fd640ec67ef04ab0364816b5e8c831f2077bff8805cfe689_Roboto-Bold.ttf",
+          "name": "Roboto-Bold.ttf"
+        }
+      },
+      {
+        "file": "assets/NewSprite.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/NewSprite2.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite2",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "duolingo-completed-lesson.mp3",
+        "kind": "audio",
+        "metadata": "",
+        "name": "duolingo-completed-lesson.mp3",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "duolingo-completed-lesson2.mp3",
+        "kind": "audio",
+        "metadata": "",
+        "name": "duolingo-completed-lesson2.mp3",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Grey Button With Shadow_Hovered.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Grey Button With Shadow_Hovered.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Menu buttons/eb4edad2c3c752116fd28898f6bf0ae8dd0ab73b5cca111dbbd1e541c92dc393_Grey Button With Shadow_Hovered.png",
+          "name": "Grey Button With Shadow_Hovered.png"
+        }
+      },
+      {
+        "file": "assets/Grey Button With Shadow_Idle.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Grey Button With Shadow_Idle.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Menu buttons/7a8f60c5db6936e591235ae6ef3eca1c856c61adcc8d2a059e4e408804ebc477_Grey Button With Shadow_Idle.png",
+          "name": "Grey Button With Shadow_Idle.png"
+        }
+      },
+      {
+        "file": "assets/Grey Button With Shadow_Pressed.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Grey Button With Shadow_Pressed.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Menu buttons/907400b52ad729d17d819ce65fcedcc7819a07bbf18d106029ef4e7fbfb14d42_Grey Button With Shadow_Pressed.png",
+          "name": "Grey Button With Shadow_Pressed.png"
+        }
+      },
+      {
+        "file": "assets/CantoraOne-Regular.ttf",
+        "kind": "font",
+        "metadata": "",
+        "name": "CantoraOne-Regular.ttf",
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Menu buttons/05b0c1364a92b436b86ca819e66b63480d1bc2fb399f6c0cf8bffbf8199ccc2a_CantoraOne-Regular.ttf",
+          "name": "CantoraOne-Regular.ttf"
+        }
+      },
+      {
+        "file": "assets/NewSprite3.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite3",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "MotionControl-Bold2.otf",
+        "kind": "font",
+        "metadata": "",
+        "name": "MotionControl-Bold2.otf",
         "userAdded": false
       }
     ]
@@ -4120,6 +4208,10 @@
     {
       "__REFERENCE_TO_SPLIT_OBJECT": true,
       "referenceTo": "/layouts/main-menu"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/layouts/win-ui"
     }
   ],
   "layoutsFolderStructure": {
@@ -4136,14 +4228,13 @@
       },
       {
         "itemName": "Main Menu"
+      },
+      {
+        "itemName": "Win UI"
       }
     ]
   },
   "externalEvents": [
-    {
-      "__REFERENCE_TO_SPLIT_OBJECT": true,
-      "referenceTo": "/externalEvents/playercontrols"
-    },
     {
       "__REFERENCE_TO_SPLIT_OBJECT": true,
       "referenceTo": "/externalEvents/hazards"
@@ -4195,6 +4286,14 @@
     {
       "__REFERENCE_TO_SPLIT_OBJECT": true,
       "referenceTo": "/externalEvents/player-respawn-system"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/externalEvents/win-state"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/externalEvents/playercontrols"
     }
   ],
   "externalEventsFolderStructure": {
@@ -4241,6 +4340,9 @@
       },
       {
         "itemName": "Player Respawn System"
+      },
+      {
+        "itemName": "Win State"
       }
     ]
   },
@@ -4505,6 +4607,10 @@
     {
       "__REFERENCE_TO_SPLIT_OBJECT": true,
       "referenceTo": "/eventsFunctionsExtensions/sticker"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/eventsFunctionsExtensions/panelspritebutton"
     }
   ],
   "externalLayouts": [],
